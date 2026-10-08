@@ -79,7 +79,7 @@ The machine-local `.claude/commands` symlink inherits workspace commands and is 
 The bindings below restate workspace rules. Those rules live outside this repo and do not load here, so these lines are not duplicates: do not delete them.
 
 - **Design routing** (workspace `AGENTS.md` → Design, taste, and UI). Visual, brand, layout, and presentation decisions go through the workspace's `../../jony-vibe/` design agent. That covers the slide deck and its screenshots, not just the web UI. A recorded consultation covers only what it covered, so a new artifact type needs a new consultation. A harness design skill's own visual rules do not replace it.
-- **Closing sections** (workspace `AGENTS.md` → Communication style). End a substantial, multi-part, or decision-heavy response with a short `## Recap`. When a useful follow-up exists, follow the recap with this exact shape:
+- **Closing sections** (workspace `AGENTS.md` → Communication style). End a substantial, multi-part, or decision-heavy response with a short `## Recap`. Count a reply as substantial whenever it reports work done (edits, commits, pushes), gives a diagnosis, or carries more than one list or table; only a short direct answer skips it. Work left uncommitted, unpushed, or unverified is a follow-up, so that reply also ends with `## Suggested Next Prompt`. When a useful follow-up exists, follow the recap with this exact shape:
 
   ````markdown
   ## Suggested Next Prompt
