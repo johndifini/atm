@@ -5,7 +5,7 @@ This repository is a single-user web ATM coding exercise. The architecture scaff
 ## Directory Structure
 
 - `../` → The Borg workspace's `repos/` directory. This repo is an independent git repo inside it, bootstrapped by the workspace's Architetto agent.
-- `../../` → The Borg workspace root, holding the workspace agents (including the `jony-vibe/` design agent) and the shared `cerebruh/` knowledge base. Neither parent exists in a standalone clone.
+- `../../` → The Borg workspace root, holding the workspace agents (including the `jony-vibe/` design agent) and the shared `knowledge-base/`, maintained by `knowledge-mgr-cerebruh/`. Neither parent exists in a standalone clone.
 - [`SPEC.md`](SPEC.md) → Authoritative behavior. Keep it truthful when implementation settles an edge case.
 - [`PLAN.md`](PLAN.md) → The approved build order.
 - [`BACKLOG.md`](BACKLOG.md) → Deferred work and known gaps. Every item carries its own approval gate. Re-read it from disk immediately before writing it, and make the narrowest edit that does the job.
